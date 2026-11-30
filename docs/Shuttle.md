@@ -1318,7 +1318,7 @@ See the endpoint docs at
 
 <!-- sample post_shuttle_reports_v2026.0 -->
 ```
-await client.Shuttle.CreateShuttleReportV2026R0Async(requestBody: new ShuttleReportCreateRequestV2026R0(runId: resourceId, format: ShuttleReportCreateRequestV2026R0FormatField.Csv, sections: Array.AsReadOnly(new [] {"summary"})));
+await client.Shuttle.CreateShuttleReportV2026R0Async(requestBody: new ShuttleReportCreateRequestV2026R0(runId: resourceId, format: ShuttleReportCreateRequestV2026R0FormatField.Csv, sections: Array.AsReadOnly(new [] {"transfer_overview"})));
 ```
 
 ### Arguments
