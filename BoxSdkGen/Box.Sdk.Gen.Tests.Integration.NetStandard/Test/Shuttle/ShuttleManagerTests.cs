@@ -81,7 +81,7 @@ namespace Box.Sdk.Gen.Tests.Integration {
         public async System.Threading.Tasks.Task TestShuttleReportsWithNonExistentIdV2026R0() {
             const string resourceId = "123456";
             await Assert.That.IsExceptionAsync(async() => await client.Shuttle.GetShuttleReportsV2026R0Async(queryParams: new GetShuttleReportsV2026R0QueryParams(runId: resourceId)));
-            await Assert.That.IsExceptionAsync(async() => await client.Shuttle.CreateShuttleReportV2026R0Async(requestBody: new ShuttleReportCreateRequestV2026R0(runId: resourceId, format: ShuttleReportCreateRequestV2026R0FormatField.Csv, sections: Array.AsReadOnly(new [] {"summary"}))));
+            await Assert.That.IsExceptionAsync(async() => await client.Shuttle.CreateShuttleReportV2026R0Async(requestBody: new ShuttleReportCreateRequestV2026R0(runId: resourceId, format: ShuttleReportCreateRequestV2026R0FormatField.Csv, sections: Array.AsReadOnly(new [] {"transfer_overview"}))));
             await Assert.That.IsExceptionAsync(async() => await client.Shuttle.GetShuttleReportByIdV2026R0Async(shuttleReportId: resourceId));
         }
 
