@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file. See [standa
 
 ## [6.23.0](https://github.com/box/box-windows-sdk-v2/compare/v6.22.0...v6.23.0) (2026-12-02)
 
+### ⚠ BREAKING CHANGES
+* **boxsdkgen:** Rename search parameter to `deleter_user_ids` (box/box-openapi[#631](https://github.com/box/box-windows-sdk-v2/issues/631)) ([#1760](https://github.com/box/box-windows-sdk-v2/issues/1760)) ([4068959](https://github.com/box/box-windows-sdk-v2/commit/4068959670e08096a36d1efe7fb581e64de59a40))
+
 
 ### **New Features and Enhancements:**
 
