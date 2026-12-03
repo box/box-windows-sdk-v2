@@ -138,8 +138,9 @@ namespace Box.Sdk.Gen.Schemas {
         [JsonPropertyName("one_time_passcode")]
         public WebLinkSharedLinkOneTimePasscodeField OneTimePasscode { get; set; }
 
-        public WebLinkSharedLinkField(string url, WebLinkSharedLinkEffectiveAccessField effectiveAccess, WebLinkSharedLinkEffectivePermissionField effectivePermission, bool isPasswordEnabled, long downloadCount, long previewCount, WebLinkSharedLinkOneTimePasscodeField oneTimePasscode) {
+        public WebLinkSharedLinkField(string url, WebLinkSharedLinkAccessField access, WebLinkSharedLinkEffectiveAccessField effectiveAccess, WebLinkSharedLinkEffectivePermissionField effectivePermission, bool isPasswordEnabled, long downloadCount, long previewCount, WebLinkSharedLinkOneTimePasscodeField oneTimePasscode) {
             Url = url;
+            Access = access;
             EffectiveAccess = effectiveAccess;
             EffectivePermission = effectivePermission;
             IsPasswordEnabled = isPasswordEnabled;
@@ -149,8 +150,9 @@ namespace Box.Sdk.Gen.Schemas {
         }
         
         [JsonConstructorAttribute]
-        internal WebLinkSharedLinkField(string url, StringEnum<WebLinkSharedLinkEffectiveAccessField> effectiveAccess, StringEnum<WebLinkSharedLinkEffectivePermissionField> effectivePermission, bool isPasswordEnabled, long downloadCount, long previewCount, WebLinkSharedLinkOneTimePasscodeField oneTimePasscode) {
+        internal WebLinkSharedLinkField(string url, StringEnum<WebLinkSharedLinkAccessField> access, StringEnum<WebLinkSharedLinkEffectiveAccessField> effectiveAccess, StringEnum<WebLinkSharedLinkEffectivePermissionField> effectivePermission, bool isPasswordEnabled, long downloadCount, long previewCount, WebLinkSharedLinkOneTimePasscodeField oneTimePasscode) {
             Url = url;
+            Access = access;
             EffectiveAccess = effectiveAccess;
             EffectivePermission = effectivePermission;
             IsPasswordEnabled = isPasswordEnabled;
