@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [10.22.0](https://github.com/box/box-windows-sdk-v2/compare/v10.21.0...v10.22.0) (2026-12-03)
+
+
+### ⚠ BREAKING CHANGES
+
+* Rename search parameter to `deleter_user_ids` (box/box-openapi#631) (#1758)
+
+### New Features and Enhancements
+
+* add `AiSessions` API support (box/box-openapi[#630](https://github.com/box/box-windows-sdk-v2/issues/630)) ([#1754](https://github.com/box/box-windows-sdk-v2/issues/1754)) ([0fa9b5e](https://github.com/box/box-windows-sdk-v2/commit/0fa9b5ecbfeb274bd763e26a78448104e574c14a))
+
+
+### Bug Fixes
+
+* Rename search parameter to `deleter_user_ids` (box/box-openapi[#631](https://github.com/box/box-windows-sdk-v2/issues/631)) ([#1758](https://github.com/box/box-windows-sdk-v2/issues/1758)) ([4e94b97](https://github.com/box/box-windows-sdk-v2/commit/4e94b97cfde2c6a2ead35de24d3afbd86860a748))
+
 ## [10.21.0](https://github.com/box/box-windows-sdk-v2/compare/v10.20.0...v10.21.0) (2026-11-18)
 
 
