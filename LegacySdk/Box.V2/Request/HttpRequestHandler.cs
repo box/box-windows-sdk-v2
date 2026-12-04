@@ -282,18 +282,25 @@ namespace Box.V2.Request
                     handler.Proxy = webProxy;
                 }
 
-                // Ensure that clients use non-deprecated versions of TLS (i.e. TLSv1.1 or greater)
+                // Guarantee TLS 1.2 as a minimum. A fixed protocol list gets TLS 1.2 added to it. The OS default
+                // (None / SystemDefault) is left alone, because replacing it with a fixed list would exclude TLS 1.3.
 #if NETSTANDARD2_0
                 try
                 {
-                    handler.SslProtocols |= System.Security.Authentication.SslProtocols.Tls12;
+                    if (handler.SslProtocols != System.Security.Authentication.SslProtocols.None)
+                    {
+                        handler.SslProtocols |= System.Security.Authentication.SslProtocols.Tls12;
+                    }
                 }
                 catch (Exception)
                 {
                     Debug.WriteLine("Could not set TLSv1.2 security protocol!");
                 }
 #elif NET462
-                System.Net.ServicePointManager.SecurityProtocol |= System.Net.SecurityProtocolType.Tls11 | System.Net.SecurityProtocolType.Tls12;
+                if (System.Net.ServicePointManager.SecurityProtocol != 0)
+                {
+                    System.Net.ServicePointManager.SecurityProtocol |= System.Net.SecurityProtocolType.Tls12;
+                }
 #else
                 FAIL THE BUILD
 #endif
