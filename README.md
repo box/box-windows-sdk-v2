@@ -259,7 +259,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md).
 # Post-Quantum TLS
 
 Both the `Box.Sdk.Gen` and `Box.V2` namespaces negotiate hybrid post-quantum key exchange (`X25519MLKEM768`) with Box over TLS 1.3 whenever the operating system's TLS stack supports it. No SDK configuration is needed.
-Older releases of the `Box.V2` namespace restrict connections to TLS 1.2, so use the latest release.
+The `Box.V2` namespace requires version 6.24.0 or later; earlier releases restrict connections to TLS 1.2.
 Whether a connection is post-quantum protected depends on your OS version and TLS settings, and on any settings that limit connections to TLS 1.2,
 such as a custom `HttpClient` whose handler sets `SslProtocols.Tls12`, or `ServicePointManager.SecurityProtocol` assigned without `Tls13` on .NET Framework.
 
