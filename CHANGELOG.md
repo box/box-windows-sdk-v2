@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [6.24.0](https://github.com/box/box-windows-sdk-v2/compare/v6.23.0...v6.24.0) (2026-12-07)
+
+
+### **Bug Fixes:**
+
+* Stop forcing TLS 1.2 so TLS 1.3 can be negotiated ([#1787](https://github.com/box/box-windows-sdk-v2/issues/1787)) ([67bc5b8](https://github.com/box/box-windows-sdk-v2/commit/67bc5b8481f6f7c86f88e7248ab156ee195d8788))
+
 ## [6.23.0](https://github.com/box/box-windows-sdk-v2/compare/v6.22.0...v6.23.0) (2026-12-02)
 
 ### ⚠ BREAKING CHANGES
