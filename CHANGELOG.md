@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file. See [standa
 
 ## [6.24.0](https://github.com/box/box-windows-sdk-v2/compare/v6.23.0...v6.24.0) (2026-12-07)
 
+### ⚠ BREAKING CHANGES
+
+* **boxsdkgen:** Include `access` in shared link fields and constructors ([box/box-openapi#634](https://github.com/box/box-openapi/pull/634)) ([#1786](https://github.com/box/box-windows-sdk-v2/pull/1786)) ([1df8e57](https://github.com/box/box-windows-sdk-v2/commit/1df8e57543c8d4081df012174a9953f821d04615))
 
 ### **Bug Fixes:**
 
