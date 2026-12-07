@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [6.24.0](https://github.com/box/box-windows-sdk-v2/compare/v6.23.0...v6.24.0) (2026-12-07)
+
+### ⚠ BREAKING CHANGES
+
+* **boxsdkgen:** Include `access` in shared link fields and constructors ([box/box-openapi#634](https://github.com/box/box-openapi/pull/634)) ([#1786](https://github.com/box/box-windows-sdk-v2/pull/1786)) ([1df8e57](https://github.com/box/box-windows-sdk-v2/commit/1df8e57543c8d4081df012174a9953f821d04615))
+
+### **Bug Fixes:**
+
+* Stop forcing TLS 1.2 so TLS 1.3 can be negotiated ([#1787](https://github.com/box/box-windows-sdk-v2/issues/1787)) ([67bc5b8](https://github.com/box/box-windows-sdk-v2/commit/67bc5b8481f6f7c86f88e7248ab156ee195d8788))
+
 ## [6.23.0](https://github.com/box/box-windows-sdk-v2/compare/v6.22.0...v6.23.0) (2026-12-02)
 
 ### ⚠ BREAKING CHANGES
