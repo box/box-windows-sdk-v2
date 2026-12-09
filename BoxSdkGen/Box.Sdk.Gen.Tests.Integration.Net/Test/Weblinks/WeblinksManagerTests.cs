@@ -30,7 +30,7 @@ namespace Box.Sdk.Gen.Tests.Integration {
             string updatedName = Utils.GetUUID();
             WebLink updatedWeblink = await client.WebLinks.UpdateWebLinkByIdAsync(webLinkId: weblink.Id, requestBody: new UpdateWebLinkByIdRequestBody() { Name = updatedName, SharedLink = new UpdateWebLinkByIdRequestBodySharedLinkField() { Access = UpdateWebLinkByIdRequestBodySharedLinkAccessField.Open, Password = password } });
             Assert.IsTrue(updatedWeblink.Name == updatedName);
-            Assert.IsTrue(StringUtils.ToStringRepresentation(NullableUtils.Unwrap(NullableUtils.Unwrap(updatedWeblink.SharedLink).Access)) == "open");
+            Assert.IsTrue(StringUtils.ToStringRepresentation(NullableUtils.Unwrap(updatedWeblink.SharedLink).Access) == "open");
             await client.WebLinks.DeleteWebLinkByIdAsync(webLinkId: weblink.Id);
             WebLink deletedWeblink = await client.WebLinks.GetWebLinkByIdAsync(webLinkId: weblink.Id);
             Assert.IsTrue(StringUtils.ToStringRepresentation(NullableUtils.Unwrap(deletedWeblink.ItemStatus)) == "trashed");
