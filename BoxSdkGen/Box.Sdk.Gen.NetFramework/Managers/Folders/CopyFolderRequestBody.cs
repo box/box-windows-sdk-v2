@@ -11,13 +11,13 @@ namespace Box.Sdk.Gen.Managers {
         /// <summary>
         /// An optional new name for the copied folder.
         /// 
-        /// There are some restrictions to the file name. Names containing
-        /// non-printable ASCII characters, forward and backward slashes
-        /// (`/`, `\`), as well as names with trailing spaces are
-        /// prohibited.
+        /// There are some restrictions to the folder name. Forward and
+        /// backward slashes (`/`, `\`) are automatically sanitized. For
+        /// example, a forward slash is replaced with an underscore (`_`).
         /// 
-        /// Additionally, the names `.` and `..` are
-        /// not allowed either.
+        /// Names containing non-printable ASCII characters, as well as
+        /// names with trailing spaces, are prohibited. Additionally, the
+        /// names `.` and `..` are not allowed either.
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; set; }

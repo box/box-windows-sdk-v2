@@ -14,8 +14,8 @@ namespace Box.Sdk.Gen.Managers {
         /// There are some restrictions to the file name. Names containing
         /// non-printable ASCII characters, forward and backward slashes
         /// (`/`, `\`), and protected names like `.` and `..` are
-        /// automatically sanitized by removing the non-allowed
-        /// characters.
+        /// automatically sanitized. For example, a forward slash is
+        /// replaced with an underscore (`_`).
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; set; }
