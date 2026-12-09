@@ -87,13 +87,13 @@ namespace Box.Sdk.Gen.Schemas {
         public bool? AreTextSignaturesEnabled { get; init; }
 
         /// <summary>
-        /// Subject of sign request email. This is cleaned by sign request. If this field is not passed, a default subject will be used.
+        /// Subject of the signature request email. HTML tags are removed, but the text inside them is kept. If not set, a default subject is used.
         /// </summary>
         [JsonPropertyName("email_subject")]
         public string? EmailSubject { get => _emailSubject; init { _emailSubject = value; _isEmailSubjectSet = true; } }
 
         /// <summary>
-        /// Message to include in sign request email. The field is cleaned through sanitization of specific characters. However, some html tags are allowed. Links included in the message are also converted to hyperlinks in the email. The message may contain the following html tags including `a`, `abbr`, `b`, `blockquote`, `code`, `em`, `i`, `ul`, `li`, `ol`, and `strong`. Be aware that when the text to html ratio is too high, the email may end up in spam filters. Custom styles on these tags are not allowed. If this field is not passed, a default message will be used.
+        /// Message to include in the signature request email. Box removes special characters and HTML tags except `a`, `abbr`, `b`, `blockquote`, `code`, `em`, `i`, `ul`, `li`, `ol`, and `strong`. Custom styles on allowed tags are removed. Box converts links in the message to hyperlinks. A high ratio of HTML to text can send the email to spam. If not set, a default message is used.
         /// </summary>
         [JsonPropertyName("email_message")]
         public string? EmailMessage { get => _emailMessage; init { _emailMessage = value; _isEmailMessageSet = true; } }
