@@ -28,6 +28,7 @@
 - [Versioning](#versioning)
   - [Version schedule](#version-schedule)
 - [Contributing](#contributing)
+- [Post-Quantum TLS](#post-quantum-tls)
 - [Questions, Bugs, and Feature Requests?](#questions-bugs-and-feature-requests)
 - [Copyright and License](#copyright-and-license)
 
@@ -198,6 +199,15 @@ We highly recommend upgrading to the latest SDK major release at the earliest co
 # Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+# Post-Quantum TLS
+
+The SDK negotiates hybrid post-quantum key exchange (`X25519MLKEM768`) with Box over TLS 1.3 whenever the operating system's TLS stack supports it. No SDK configuration is needed.
+Whether a connection is post-quantum protected depends on your OS version and TLS settings, and on any settings that limit connections to TLS 1.2,
+such as a custom `HttpClient` whose handler sets `SslProtocols.Tls12`, or `ServicePointManager.SecurityProtocol` assigned without `Tls13` on .NET Framework.
+
+For runtime and OS requirements, settings to check, and how to verify negotiation, see the
+[post-quantum TLS guide](https://developer.box.com/guides/security/post-quantum-tls/).
 
 # Questions, Bugs, and Feature Requests?
 
