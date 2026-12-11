@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [10.23.0](https://github.com/box/box-windows-sdk-v2/compare/v10.22.0...v10.23.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* Add `Access` to file, folder, and web link shared-link fields (box/box-openapi#634) (#1785)
+
+### Bug Fixes
+
+* Add `Access` to file, folder, and web link shared-link fields (box/box-openapi[#634](https://github.com/box/box-windows-sdk-v2/issues/634)) ([#1785](https://github.com/box/box-windows-sdk-v2/issues/1785)) ([47abcb7](https://github.com/box/box-windows-sdk-v2/commit/47abcb7dacfe4bb513305e6601c1af937c6c555c))
+
 ## [10.22.0](https://github.com/box/box-windows-sdk-v2/compare/v10.21.0...v10.22.0) (2026-12-03)
 
 
