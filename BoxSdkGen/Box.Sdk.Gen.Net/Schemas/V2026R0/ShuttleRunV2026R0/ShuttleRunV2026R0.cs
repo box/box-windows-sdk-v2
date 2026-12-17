@@ -21,7 +21,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected long? _durationSeconds { get; set; }
 
         /// <summary>
-        /// The unique identifier for the shuttle run, in the form
+        /// The unique identifier for the Shuttle run, in the form
         /// `{job_id}:{run_number}`.
         /// </summary>
         [JsonPropertyName("id")]
@@ -35,7 +35,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleRunV2026R0TypeField> Type { get; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job this run belongs to.
+        /// The unique identifier of the Shuttle job this run belongs to.
         /// </summary>
         [JsonPropertyName("job_id")]
         public string JobId { get; }
@@ -50,7 +50,7 @@ namespace Box.Sdk.Gen.Schemas {
         public string RunMode { get; }
 
         /// <summary>
-        /// The current state of the shuttle run. This is an open string whose set
+        /// The current state of the Shuttle run. This is an open string whose set
         /// of values is expected to grow; the currently documented values include
         /// `running`, `stopping`, `completed`, `completed_with_errors`, `stopped`,
         /// `failed`, `timed_out`, and `unknown`. Clients should treat any value

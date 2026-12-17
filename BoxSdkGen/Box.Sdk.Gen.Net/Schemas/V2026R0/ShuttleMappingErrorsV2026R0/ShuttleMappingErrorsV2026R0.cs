@@ -21,7 +21,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected string? _prevMarker { get; set; }
 
         /// <summary>
-        /// A list of shuttle mapping errors.
+        /// A list of Shuttle mapping errors.
         /// </summary>
         [JsonPropertyName("entries")]
         public IReadOnlyList<ShuttleMappingErrorV2026R0> Entries { get; }
