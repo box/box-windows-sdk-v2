@@ -13,7 +13,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleJobScheduleTriggerByJobV2026R0TypeField> Type { get; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job whose run starts this
+        /// The unique identifier of the Shuttle job whose run starts this
         /// schedule.
         /// </summary>
         [JsonPropertyName("triggered_by_job_id")]

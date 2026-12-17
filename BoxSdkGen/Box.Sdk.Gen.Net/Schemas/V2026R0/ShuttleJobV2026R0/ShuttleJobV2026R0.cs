@@ -15,7 +15,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected string? _comment { get; set; }
 
         /// <summary>
-        /// The unique identifier for the shuttle job.
+        /// The unique identifier for the Shuttle job.
         /// </summary>
         [JsonPropertyName("id")]
         public string Id { get; }
@@ -28,26 +28,26 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleJobV2026R0TypeField> Type { get; }
 
         /// <summary>
-        /// The human-readable name of the shuttle job.
+        /// The human-readable name of the Shuttle job.
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; }
 
         /// <summary>
-        /// An optional free-form comment describing the shuttle job.
+        /// An optional free-form comment describing the Shuttle job.
         /// </summary>
         [JsonPropertyName("comment")]
         public string? Comment { get => _comment; init { _comment = value; _isCommentSet = true; } }
 
         /// <summary>
-        /// The type of work the shuttle job performs.
+        /// The type of work the Shuttle job performs.
         /// </summary>
         [JsonPropertyName("job_type")]
         [JsonConverter(typeof(StringEnumConverter<ShuttleJobV2026R0JobTypeField>))]
         public StringEnum<ShuttleJobV2026R0JobTypeField> JobType { get; }
 
         /// <summary>
-        /// The current state of the shuttle job. This is an open string whose set
+        /// The current state of the Shuttle job. This is an open string whose set
         /// of values is expected to grow; the currently documented values include
         /// `created`, `started`, `stopped`, `completed`, `failed`, `invalid`, and
         /// `unknown`. Clients should treat any value they do not recognize as
@@ -77,7 +77,7 @@ namespace Box.Sdk.Gen.Schemas {
         public string MappingState { get; }
 
         /// <summary>
-        /// The source system the shuttle job migrates content from.
+        /// The source system the Shuttle job migrates content from.
         /// </summary>
         [JsonPropertyName("source_system")]
         public ShuttleJobV2026R0SourceSystemField SourceSystem { get; }
@@ -90,13 +90,13 @@ namespace Box.Sdk.Gen.Schemas {
         public ShuttleJobV2026R0AccountMappingField? AccountMapping { get; init; }
 
         /// <summary>
-        /// A list of free-form tags associated with the shuttle job.
+        /// A list of free-form tags associated with the Shuttle job.
         /// </summary>
         [JsonPropertyName("tags")]
         public IReadOnlyList<string>? Tags { get; init; }
 
         /// <summary>
-        /// The tunable settings that control how the shuttle job runs.
+        /// The tunable settings that control how the Shuttle job runs.
         /// </summary>
         [JsonPropertyName("settings")]
         public ShuttleJobV2026R0SettingsField? Settings { get; init; }

@@ -6,13 +6,13 @@ using System.Collections.Generic;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleSystemCreateRequestV2026R0 : ISerializable {
         /// <summary>
-        /// The display name for the new shuttle system.
+        /// The display name for the new Shuttle system.
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; }
 
         /// <summary>
-        /// The public system type identifier for the new shuttle system. Only
+        /// The public system type identifier for the new Shuttle system. Only
         /// `windows` is currently supported through the public API.
         /// </summary>
         [JsonPropertyName("system_type")]
