@@ -8,7 +8,7 @@ using Box.Sdk.Gen.Parameters;
 namespace Box.Sdk.Gen.Managers {
     public class GetShuttleDiscoveredSubjectsV2026R0QueryParams {
         /// <summary>
-        /// The unique identifier of the shuttle job whose discovered subjects to list.
+        /// The unique identifier of the Shuttle job whose discovered subjects to list.
         /// </summary>
         public string JobId { get; }
 

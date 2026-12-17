@@ -8,7 +8,7 @@ using Box.Sdk.Gen.Parameters;
 namespace Box.Sdk.Gen.Managers {
     public interface IShuttleManager {
         /// <summary>
-    /// Returns a paginated list of shuttle systems accessible to the
+    /// Returns a paginated list of Shuttle systems accessible to the
     /// authenticated user.
     /// </summary>
     /// <param name="queryParams">
@@ -23,7 +23,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleSystemsV2026R0> GetShuttleSystemsV2026R0Async(GetShuttleSystemsV2026R0QueryParams? queryParams = default, GetShuttleSystemsV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Creates a new shuttle system. Only Windows agent systems can be created
+    /// Creates a new Shuttle system. Only Windows agent systems can be created
     /// through the public API; other system types must be configured through the
     /// Shuttle application.
     /// </summary>
@@ -39,11 +39,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleSystemV2026R0> CreateShuttleSystemV2026R0Async(ShuttleSystemCreateRequestV2026R0 requestBody, CreateShuttleSystemV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns details for a single shuttle system identified by its ID,
+    /// Returns details for a single Shuttle system identified by its ID,
     /// including its type and connection state.
     /// </summary>
     /// <param name="shuttleSystemId">
-    /// The unique identifier for the shuttle system.
+    /// The unique identifier for the Shuttle system.
     /// Example: "6a315c0754833bfc5df067bf"
     /// </param>
     /// <param name="headers">
@@ -55,11 +55,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleSystemV2026R0> GetShuttleSystemByIdV2026R0Async(string shuttleSystemId, GetShuttleSystemByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Updates the mutable properties of an existing shuttle system identified by
+    /// Updates the mutable properties of an existing Shuttle system identified by
     /// its ID. Only the fields supplied in the request body are changed.
     /// </summary>
     /// <param name="shuttleSystemId">
-    /// The unique identifier for the shuttle system.
+    /// The unique identifier for the Shuttle system.
     /// Example: "6a315c0754833bfc5df067bf"
     /// </param>
     /// <param name="requestBody">
@@ -74,11 +74,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleSystemV2026R0> UpdateShuttleSystemByIdV2026R0Async(string shuttleSystemId, ShuttleSystemUpdateRequestV2026R0 requestBody, UpdateShuttleSystemByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Permanently deletes the shuttle system identified by its ID. This does not
+    /// Permanently deletes the Shuttle system identified by its ID. This does not
     /// affect content that has already been migrated.
     /// </summary>
     /// <param name="shuttleSystemId">
-    /// The unique identifier for the shuttle system.
+    /// The unique identifier for the Shuttle system.
     /// Example: "6a315c0754833bfc5df067bf"
     /// </param>
     /// <param name="headers">
@@ -90,12 +90,12 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task DeleteShuttleSystemByIdV2026R0Async(string shuttleSystemId, DeleteShuttleSystemByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Issues a new installation token for the Windows shuttle system identified
+    /// Issues a new installation token for the Windows Shuttle system identified
     /// by its ID. Paste the returned token into the Windows agent installer to
     /// register the agent with this system.
     /// </summary>
     /// <param name="shuttleSystemId">
-    /// The unique identifier for the shuttle system.
+    /// The unique identifier for the Shuttle system.
     /// Example: "6a315c0754833bfc5df067bf"
     /// </param>
     /// <param name="headers">
@@ -107,7 +107,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleAgentCredentialsV2026R0> CreateShuttleSystemIssueRegistrationTokenV2026R0Async(string shuttleSystemId, CreateShuttleSystemIssueRegistrationTokenV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of shuttle jobs accessible to the authenticated
+    /// Returns a paginated list of Shuttle jobs accessible to the authenticated
     /// user.
     /// </summary>
     /// <param name="queryParams">
@@ -122,7 +122,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobsV2026R0> GetShuttleJobsV2026R0Async(GetShuttleJobsV2026R0QueryParams? queryParams = default, GetShuttleJobsV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Creates a new shuttle job that describes a migration from the given source
+    /// Creates a new Shuttle job that describes a migration from the given source
     /// system into Box.
     /// </summary>
     /// <param name="requestBody">
@@ -137,11 +137,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobV2026R0> CreateShuttleJobV2026R0Async(ShuttleJobCreateRequestV2026R0 requestBody, CreateShuttleJobV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns details for a single shuttle job identified by its ID, including
+    /// Returns details for a single Shuttle job identified by its ID, including
     /// its current state, mapping-preparation state, and configured source system.
     /// </summary>
     /// <param name="shuttleJobId">
-    /// The unique identifier for the shuttle job.
+    /// The unique identifier for the Shuttle job.
     /// Example: "6a3ba68e810d9156194530a1"
     /// </param>
     /// <param name="headers">
@@ -153,11 +153,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobV2026R0> GetShuttleJobByIdV2026R0Async(string shuttleJobId, GetShuttleJobByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Updates the mutable properties of an existing shuttle job identified by its
+    /// Updates the mutable properties of an existing Shuttle job identified by its
     /// ID. Only the fields supplied in the request body are changed.
     /// </summary>
     /// <param name="shuttleJobId">
-    /// The unique identifier for the shuttle job.
+    /// The unique identifier for the Shuttle job.
     /// Example: "6a3ba68e810d9156194530a1"
     /// </param>
     /// <param name="requestBody">
@@ -172,11 +172,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobV2026R0> UpdateShuttleJobByIdV2026R0Async(string shuttleJobId, ShuttleJobUpdateRequestV2026R0 requestBody, UpdateShuttleJobByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Permanently deletes the shuttle job identified by its ID. This does not
+    /// Permanently deletes the Shuttle job identified by its ID. This does not
     /// affect content that has already been migrated.
     /// </summary>
     /// <param name="shuttleJobId">
-    /// The unique identifier for the shuttle job.
+    /// The unique identifier for the Shuttle job.
     /// Example: "6a3ba68e810d9156194530a1"
     /// </param>
     /// <param name="headers">
@@ -192,7 +192,7 @@ namespace Box.Sdk.Gen.Managers {
     /// simulation mode.
     /// </summary>
     /// <param name="shuttleJobId">
-    /// The unique identifier for the shuttle job.
+    /// The unique identifier for the Shuttle job.
     /// Example: "6a3ba68e810d9156194530a1"
     /// </param>
     /// <param name="requestBody">
@@ -207,12 +207,12 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task CreateShuttleJobStartV2026R0Async(string shuttleJobId, ShuttleJobStartRequestV2026R0? requestBody = null, CreateShuttleJobStartV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Stops a running shuttle job identified by its ID. Any work already in
+    /// Stops a running Shuttle job identified by its ID. Any work already in
     /// progress is allowed to finish before the job transitions to a stopped
     /// state.
     /// </summary>
     /// <param name="shuttleJobId">
-    /// The unique identifier for the shuttle job.
+    /// The unique identifier for the Shuttle job.
     /// Example: "6a3ba68e810d9156194530a1"
     /// </param>
     /// <param name="headers">
@@ -228,7 +228,7 @@ namespace Box.Sdk.Gen.Managers {
     /// relevant when account mapping is enabled.
     /// </summary>
     /// <param name="shuttleJobId">
-    /// The unique identifier for the shuttle job.
+    /// The unique identifier for the Shuttle job.
     /// Example: "6a3ba68e810d9156194530a1"
     /// </param>
     /// <param name="headers">
@@ -240,7 +240,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task CreateShuttleJobPrepareMigrationV2026R0Async(string shuttleJobId, CreateShuttleJobPrepareMigrationV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of runs for the shuttle job identified by
+    /// Returns a paginated list of runs for the Shuttle job identified by
     /// `job_id`.
     /// </summary>
     /// <param name="queryParams">
@@ -255,11 +255,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleRunsV2026R0> GetShuttleRunsV2026R0Async(GetShuttleRunsV2026R0QueryParams queryParams, GetShuttleRunsV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns details for a single shuttle run identified by its ID, including
+    /// Returns details for a single Shuttle run identified by its ID, including
     /// its mode, state, timing, and transfer statistics.
     /// </summary>
     /// <param name="shuttleRunId">
-    /// The unique identifier for the shuttle run, in the form
+    /// The unique identifier for the Shuttle run, in the form
     /// `{job_id}:{run_number}`.
     /// Example: "6a3ba68e810d9156194530a1:42"
     /// </param>
@@ -272,7 +272,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleRunV2026R0> GetShuttleRunByIdV2026R0Async(string shuttleRunId, GetShuttleRunByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of schedules for the shuttle job identified by
+    /// Returns a paginated list of schedules for the Shuttle job identified by
     /// `job_id`.
     /// </summary>
     /// <param name="queryParams">
@@ -287,7 +287,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobSchedulesV2026R0> GetShuttleJobSchedulesV2026R0Async(GetShuttleJobSchedulesV2026R0QueryParams queryParams, GetShuttleJobSchedulesV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Creates a schedule that starts runs of the shuttle job identified by
+    /// Creates a schedule that starts runs of the Shuttle job identified by
     /// `job_id`. The schedule starts a run either at a wall-clock time or after
     /// another job's run meets a condition. Schedules cannot start a run in
     /// `scan` mode.
@@ -304,10 +304,10 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobScheduleV2026R0> CreateShuttleJobScheduleV2026R0Async(ShuttleJobScheduleCreateRequestV2026R0 requestBody, CreateShuttleJobScheduleV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Retrieves the shuttle job schedule identified by its ID.
+    /// Retrieves the Shuttle job schedule identified by its ID.
     /// </summary>
     /// <param name="shuttleJobScheduleId">
-    /// The unique identifier for the shuttle job schedule.
+    /// The unique identifier for the Shuttle job schedule.
     /// Example: "7c1ba68e810d9156194530b2"
     /// </param>
     /// <param name="headers">
@@ -319,12 +319,12 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobScheduleV2026R0> GetShuttleJobScheduleByIdV2026R0Async(string shuttleJobScheduleId, GetShuttleJobScheduleByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Updates the mutable properties of an existing shuttle job schedule
+    /// Updates the mutable properties of an existing Shuttle job schedule
     /// identified by its ID. Only the fields supplied in the request body are
     /// changed. The owning job cannot be changed.
     /// </summary>
     /// <param name="shuttleJobScheduleId">
-    /// The unique identifier for the shuttle job schedule.
+    /// The unique identifier for the Shuttle job schedule.
     /// Example: "7c1ba68e810d9156194530b2"
     /// </param>
     /// <param name="requestBody">
@@ -339,11 +339,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleJobScheduleV2026R0> UpdateShuttleJobScheduleByIdV2026R0Async(string shuttleJobScheduleId, ShuttleJobScheduleUpdateRequestV2026R0 requestBody, UpdateShuttleJobScheduleByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Permanently deletes the shuttle job schedule identified by its ID. This
+    /// Permanently deletes the Shuttle job schedule identified by its ID. This
     /// does not affect runs that have already started.
     /// </summary>
     /// <param name="shuttleJobScheduleId">
-    /// The unique identifier for the shuttle job schedule.
+    /// The unique identifier for the Shuttle job schedule.
     /// Example: "7c1ba68e810d9156194530b2"
     /// </param>
     /// <param name="headers">
@@ -355,7 +355,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task DeleteShuttleJobScheduleByIdV2026R0Async(string shuttleJobScheduleId, DeleteShuttleJobScheduleByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of path mappings for the shuttle job identified
+    /// Returns a paginated list of path mappings for the Shuttle job identified
     /// by `job_id`.
     /// </summary>
     /// <param name="queryParams">
@@ -371,7 +371,7 @@ namespace Box.Sdk.Gen.Managers {
 
         /// <summary>
     /// Creates a path mapping that connects a source location on the migrated
-    /// system to a destination in Box for the given shuttle job.
+    /// system to a destination in Box for the given Shuttle job.
     /// </summary>
     /// <param name="requestBody">
     /// Request body of createShuttlePathMappingV2026R0 method
@@ -385,11 +385,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttlePathMappingV2026R0> CreateShuttlePathMappingV2026R0Async(ShuttlePathMappingCreateRequestV2026R0 requestBody, CreateShuttlePathMappingV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns details for a single shuttle path mapping identified by its ID,
+    /// Returns details for a single Shuttle path mapping identified by its ID,
     /// including the source location and destination, if any.
     /// </summary>
     /// <param name="shuttlePathMappingId">
-    /// The unique identifier for the shuttle path mapping.
+    /// The unique identifier for the Shuttle path mapping.
     /// Example: "6a3ba7a24ea17bc9461eeacd"
     /// </param>
     /// <param name="headers">
@@ -401,12 +401,12 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttlePathMappingV2026R0> GetShuttlePathMappingByIdV2026R0Async(string shuttlePathMappingId, GetShuttlePathMappingByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Updates the mutable properties of an existing shuttle path mapping
+    /// Updates the mutable properties of an existing Shuttle path mapping
     /// identified by its ID. Only the fields supplied in the request body are
     /// changed.
     /// </summary>
     /// <param name="shuttlePathMappingId">
-    /// The unique identifier for the shuttle path mapping.
+    /// The unique identifier for the Shuttle path mapping.
     /// Example: "6a3ba7a24ea17bc9461eeacd"
     /// </param>
     /// <param name="requestBody">
@@ -421,11 +421,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttlePathMappingV2026R0> UpdateShuttlePathMappingByIdV2026R0Async(string shuttlePathMappingId, ShuttlePathMappingUpdateRequestV2026R0 requestBody, UpdateShuttlePathMappingByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Permanently deletes the shuttle path mapping identified by its ID. This
+    /// Permanently deletes the Shuttle path mapping identified by its ID. This
     /// does not affect content that has already been migrated.
     /// </summary>
     /// <param name="shuttlePathMappingId">
-    /// The unique identifier for the shuttle path mapping.
+    /// The unique identifier for the Shuttle path mapping.
     /// Example: "6a3ba7a24ea17bc9461eeacd"
     /// </param>
     /// <param name="headers">
@@ -507,7 +507,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task CreateShuttleSubjectMappingImportV2026R0Async(ShuttleSubjectMappingImportCreateRequestV2026R0 requestBody, CreateShuttleSubjectMappingImportV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of subject mappings for the shuttle job identified
+    /// Returns a paginated list of subject mappings for the Shuttle job identified
     /// by `job_id`.
     /// </summary>
     /// <param name="queryParams">
@@ -523,7 +523,7 @@ namespace Box.Sdk.Gen.Managers {
 
         /// <summary>
     /// Creates a subject mapping that connects a discovered source subject to a
-    /// Box user or group for the given shuttle job.
+    /// Box user or group for the given Shuttle job.
     /// </summary>
     /// <param name="requestBody">
     /// Request body of createShuttleSubjectMappingV2026R0 method
@@ -537,11 +537,11 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleSubjectMappingV2026R0> CreateShuttleSubjectMappingV2026R0Async(ShuttleSubjectMappingCreateRequestV2026R0 requestBody, CreateShuttleSubjectMappingV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns details for a single shuttle subject mapping identified by its ID,
+    /// Returns details for a single Shuttle subject mapping identified by its ID,
     /// including the source subject and Box target, if any.
     /// </summary>
     /// <param name="shuttleSubjectMappingId">
-    /// The unique identifier for the shuttle subject mapping.
+    /// The unique identifier for the Shuttle subject mapping.
     /// Example: "6a3ba7b12ea17bc9461eeace"
     /// </param>
     /// <param name="headers">
@@ -553,12 +553,12 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleSubjectMappingV2026R0> GetShuttleSubjectMappingByIdV2026R0Async(string shuttleSubjectMappingId, GetShuttleSubjectMappingByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Updates the mutable properties of an existing shuttle subject mapping
+    /// Updates the mutable properties of an existing Shuttle subject mapping
     /// identified by its ID. Only the fields supplied in the request body are
     /// changed.
     /// </summary>
     /// <param name="shuttleSubjectMappingId">
-    /// The unique identifier for the shuttle subject mapping.
+    /// The unique identifier for the Shuttle subject mapping.
     /// Example: "6a3ba7b12ea17bc9461eeace"
     /// </param>
     /// <param name="requestBody">
@@ -573,10 +573,10 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleSubjectMappingV2026R0> UpdateShuttleSubjectMappingByIdV2026R0Async(string shuttleSubjectMappingId, ShuttleSubjectMappingUpdateRequestV2026R0 requestBody, UpdateShuttleSubjectMappingByIdV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Permanently deletes the shuttle subject mapping identified by its ID.
+    /// Permanently deletes the Shuttle subject mapping identified by its ID.
     /// </summary>
     /// <param name="shuttleSubjectMappingId">
-    /// The unique identifier for the shuttle subject mapping.
+    /// The unique identifier for the Shuttle subject mapping.
     /// Example: "6a3ba7b12ea17bc9461eeace"
     /// </param>
     /// <param name="headers">
@@ -589,7 +589,7 @@ namespace Box.Sdk.Gen.Managers {
 
         /// <summary>
     /// Returns a paginated list of subjects discovered on the source system for
-    /// the shuttle job identified by `job_id`.
+    /// the Shuttle job identified by `job_id`.
     /// </summary>
     /// <param name="queryParams">
     /// Query parameters of getShuttleDiscoveredSubjectsV2026R0 method
@@ -603,7 +603,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleDiscoveredSubjectsV2026R0> GetShuttleDiscoveredSubjectsV2026R0Async(GetShuttleDiscoveredSubjectsV2026R0QueryParams queryParams, GetShuttleDiscoveredSubjectsV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of source or target path entries for a shuttle
+    /// Returns a paginated list of source or target path entries for a Shuttle
     /// job. Call with only `job_id` and `side` to list the roots, then browse one
     /// level at a time using `path`, `path_id`, or both. Each entry includes
     /// `path`, `path_id`, `is_directory`, and a `scope` object (`account` or
@@ -622,7 +622,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttlePathEntriesV2026R0> GetShuttlePathEntriesV2026R0Async(GetShuttlePathEntriesV2026R0QueryParams queryParams, GetShuttlePathEntriesV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of mapping errors for a shuttle job. Only the latest
+    /// Returns a paginated list of mapping errors for a Shuttle job. Only the latest
     /// record for each error is returned. The revision field identifies the mapping
     /// revision in which that error was generated.
     /// </summary>
@@ -638,7 +638,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleMappingErrorsV2026R0> GetShuttleMappingErrorsV2026R0Async(GetShuttleMappingErrorsV2026R0QueryParams queryParams, GetShuttleMappingErrorsV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns a paginated list of reports generated for the shuttle run
+    /// Returns a paginated list of reports generated for the Shuttle run
     /// identified by `run_id`.
     /// </summary>
     /// <param name="queryParams">
@@ -653,7 +653,7 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleReportsV2026R0> GetShuttleReportsV2026R0Async(GetShuttleReportsV2026R0QueryParams queryParams, GetShuttleReportsV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Requests asynchronous generation of a report for a shuttle run. The
+    /// Requests asynchronous generation of a report for a Shuttle run. The
     /// report is returned immediately in `pending` or `processing` status.
     /// Poll `GET /shuttle_reports/{shuttle_report_id}` while `status` is
     /// `pending` or `processing`. Stop when `status` is `complete`, `failed`,
@@ -672,12 +672,12 @@ namespace Box.Sdk.Gen.Managers {
     public System.Threading.Tasks.Task<ShuttleReportV2026R0> CreateShuttleReportV2026R0Async(ShuttleReportCreateRequestV2026R0 requestBody, CreateShuttleReportV2026R0Headers? headers = default, System.Threading.CancellationToken? cancellationToken = null) => throw new System.NotImplementedException("This method needs to be implemented by the derived class before calling it.");
 
         /// <summary>
-    /// Returns details for a single shuttle report identified by its ID,
+    /// Returns details for a single Shuttle report identified by its ID,
     /// including generation status and, once generation finishes, the Box
     /// output reference.
     /// </summary>
     /// <param name="shuttleReportId">
-    /// The unique identifier for the shuttle report.
+    /// The unique identifier for the Shuttle report.
     /// Example: "6a3ba8d14f2c91e8370b4d12"
     /// </param>
     /// <param name="headers">

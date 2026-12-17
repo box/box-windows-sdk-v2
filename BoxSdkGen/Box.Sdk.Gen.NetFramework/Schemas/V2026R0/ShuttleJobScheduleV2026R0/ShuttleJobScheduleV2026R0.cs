@@ -19,7 +19,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected System.DateTimeOffset? _lastAttemptAt { get; set; }
 
         /// <summary>
-        /// The unique identifier for the shuttle job schedule.
+        /// The unique identifier for the Shuttle job schedule.
         /// </summary>
         [JsonPropertyName("id")]
         public string Id { get; set; }
@@ -32,7 +32,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleJobScheduleV2026R0TypeField> Type { get; set; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job this schedule belongs to.
+        /// The unique identifier of the Shuttle job this schedule belongs to.
         /// </summary>
         [JsonPropertyName("job_id")]
         public string JobId { get; set; }

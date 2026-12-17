@@ -9,13 +9,13 @@ using Box.Sdk.Gen.Schemas;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleJobCreateRequestV2026R0 : ISerializable {
         /// <summary>
-        /// The human-readable name of the shuttle job.
+        /// The human-readable name of the Shuttle job.
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; }
 
         /// <summary>
-        /// The type of work the shuttle job performs.
+        /// The type of work the Shuttle job performs.
         /// </summary>
         [JsonPropertyName("job_type")]
         [JsonConverter(typeof(StringEnumConverter<ShuttleJobCreateRequestV2026R0JobTypeField>))]
@@ -28,13 +28,13 @@ namespace Box.Sdk.Gen.Schemas {
         public string SourceSystemId { get; }
 
         /// <summary>
-        /// An optional free-form comment describing the shuttle job.
+        /// An optional free-form comment describing the Shuttle job.
         /// </summary>
         [JsonPropertyName("comment")]
         public string? Comment { get; init; }
 
         /// <summary>
-        /// A list of free-form tags associated with the shuttle job.
+        /// A list of free-form tags associated with the Shuttle job.
         /// </summary>
         [JsonPropertyName("tags")]
         public IReadOnlyList<string>? Tags { get; init; }
@@ -48,7 +48,7 @@ namespace Box.Sdk.Gen.Schemas {
         public ShuttleJobCreateRequestV2026R0AccountMappingField? AccountMapping { get; init; }
 
         /// <summary>
-        /// The tunable settings that control how the shuttle job runs.
+        /// The tunable settings that control how the Shuttle job runs.
         /// </summary>
         [JsonPropertyName("settings")]
         public ShuttleJobCreateRequestV2026R0SettingsField? Settings { get; init; }

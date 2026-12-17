@@ -20,7 +20,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleDiscoveredSubjectV2026R0TypeField> Type { get; set; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job this subject belongs to.
+        /// The unique identifier of the Shuttle job this subject belongs to.
         /// </summary>
         [JsonPropertyName("job_id")]
         public string JobId { get; set; }

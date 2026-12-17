@@ -21,7 +21,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected string _prevMarker { get; set; }
 
         /// <summary>
-        /// A list of shuttle jobs.
+        /// A list of Shuttle jobs.
         /// </summary>
         [JsonPropertyName("entries")]
         public IReadOnlyList<ShuttleJobV2026R0> Entries { get; set; }
