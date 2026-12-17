@@ -8,7 +8,7 @@ using Box.Sdk.Gen.Parameters;
 namespace Box.Sdk.Gen.Managers {
     public class GetShuttleReportsV2026R0QueryParams {
         /// <summary>
-        /// The unique identifier of the shuttle run whose reports to list.
+        /// The unique identifier of the Shuttle run whose reports to list.
         /// </summary>
         public string RunId { get; set; }
 

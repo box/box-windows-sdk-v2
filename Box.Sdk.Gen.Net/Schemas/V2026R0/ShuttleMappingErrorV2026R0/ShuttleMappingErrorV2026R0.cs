@@ -21,7 +21,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleMappingErrorV2026R0TypeField> Type { get; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job this error belongs to.
+        /// The unique identifier of the Shuttle job this error belongs to.
         /// </summary>
         [JsonPropertyName("job_id")]
         public string JobId { get; }
