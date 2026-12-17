@@ -6,7 +6,7 @@ using Box.Sdk.Gen.Internal;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleSystemUpdateRequestV2026R0 : ISerializable {
         /// <summary>
-        /// The updated display name for the shuttle system.
+        /// The updated display name for the Shuttle system.
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; set; }

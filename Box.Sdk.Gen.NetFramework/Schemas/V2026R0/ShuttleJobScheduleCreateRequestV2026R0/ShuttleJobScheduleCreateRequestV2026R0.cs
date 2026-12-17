@@ -13,7 +13,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected string _description { get; set; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job this schedule belongs to.
+        /// The unique identifier of the Shuttle job this schedule belongs to.
         /// </summary>
         [JsonPropertyName("job_id")]
         public string JobId { get; set; }

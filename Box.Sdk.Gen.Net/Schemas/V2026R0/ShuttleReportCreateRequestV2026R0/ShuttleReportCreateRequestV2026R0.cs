@@ -8,7 +8,7 @@ using Box.Sdk.Gen.Internal;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleReportCreateRequestV2026R0 : ISerializable {
         /// <summary>
-        /// The unique identifier of the shuttle run to generate a report for.
+        /// The unique identifier of the Shuttle run to generate a report for.
         /// </summary>
         [JsonPropertyName("run_id")]
         public string RunId { get; }

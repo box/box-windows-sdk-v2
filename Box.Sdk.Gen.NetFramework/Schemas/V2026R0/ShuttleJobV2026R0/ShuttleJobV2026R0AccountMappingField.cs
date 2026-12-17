@@ -7,7 +7,7 @@ using Box.Sdk.Gen.Schemas;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleJobV2026R0AccountMappingField : ISerializable {
         /// <summary>
-        /// Whether account mapping is enabled for the shuttle job.
+        /// Whether account mapping is enabled for the Shuttle job.
         /// </summary>
         [JsonPropertyName("is_enabled")]
         public bool IsEnabled { get; set; }

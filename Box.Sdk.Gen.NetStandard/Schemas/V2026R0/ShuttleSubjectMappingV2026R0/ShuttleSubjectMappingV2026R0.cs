@@ -19,7 +19,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected int? _revision { get; set; }
 
         /// <summary>
-        /// The unique identifier for the shuttle subject mapping.
+        /// The unique identifier for the Shuttle subject mapping.
         /// </summary>
         [JsonPropertyName("id")]
         public string Id { get; set; }
@@ -32,7 +32,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleSubjectMappingV2026R0TypeField> Type { get; set; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job this mapping belongs to.
+        /// The unique identifier of the Shuttle job this mapping belongs to.
         /// </summary>
         [JsonPropertyName("job_id")]
         public string JobId { get; set; }
