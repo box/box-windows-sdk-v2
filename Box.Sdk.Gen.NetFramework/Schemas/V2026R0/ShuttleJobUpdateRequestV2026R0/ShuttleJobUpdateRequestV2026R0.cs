@@ -15,19 +15,19 @@ namespace Box.Sdk.Gen.Schemas {
         protected string _comment { get; set; }
 
         /// <summary>
-        /// The human-readable name of the shuttle job.
+        /// The human-readable name of the Shuttle job.
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; set; }
 
         /// <summary>
-        /// An optional free-form comment describing the shuttle job.
+        /// An optional free-form comment describing the Shuttle job.
         /// </summary>
         [JsonPropertyName("comment")]
         public string Comment { get => _comment; set { _comment = value; _isCommentSet = true; } }
 
         /// <summary>
-        /// A list of free-form tags associated with the shuttle job.
+        /// A list of free-form tags associated with the Shuttle job.
         /// </summary>
         [JsonPropertyName("tags")]
         public IReadOnlyList<string> Tags { get; set; }
@@ -40,7 +40,7 @@ namespace Box.Sdk.Gen.Schemas {
         public ShuttleJobUpdateRequestV2026R0AccountMappingField AccountMapping { get; set; }
 
         /// <summary>
-        /// The tunable settings that control how the shuttle job runs.
+        /// The tunable settings that control how the Shuttle job runs.
         /// </summary>
         [JsonPropertyName("settings")]
         public ShuttleJobUpdateRequestV2026R0SettingsField Settings { get; set; }

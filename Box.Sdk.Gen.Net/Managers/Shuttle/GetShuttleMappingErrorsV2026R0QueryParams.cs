@@ -8,7 +8,7 @@ using Box.Sdk.Gen.Parameters;
 namespace Box.Sdk.Gen.Managers {
     public class GetShuttleMappingErrorsV2026R0QueryParams {
         /// <summary>
-        /// The unique identifier of the shuttle job whose mapping errors to list.
+        /// The unique identifier of the Shuttle job whose mapping errors to list.
         /// </summary>
         public string JobId { get; }
 

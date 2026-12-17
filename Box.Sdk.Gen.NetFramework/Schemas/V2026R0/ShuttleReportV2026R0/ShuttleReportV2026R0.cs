@@ -15,7 +15,7 @@ namespace Box.Sdk.Gen.Schemas {
         protected System.DateTimeOffset? _completedAt { get; set; }
 
         /// <summary>
-        /// The unique identifier for the shuttle report.
+        /// The unique identifier for the Shuttle report.
         /// </summary>
         [JsonPropertyName("id")]
         public string Id { get; set; }
@@ -28,7 +28,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleReportV2026R0TypeField> Type { get; set; }
 
         /// <summary>
-        /// The unique identifier of the shuttle run this report was generated
+        /// The unique identifier of the Shuttle run this report was generated
         /// for.
         /// </summary>
         [JsonPropertyName("run_id")]
