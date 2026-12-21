@@ -5,7 +5,7 @@ using Box.Sdk.Gen.Internal;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleSubjectMappingImportCreateRequestV2026R0 : ISerializable {
         /// <summary>
-        /// The unique identifier of the shuttle job whose subject mappings are
+        /// The unique identifier of the Shuttle job whose subject mappings are
         /// replaced.
         /// </summary>
         [JsonPropertyName("job_id")]

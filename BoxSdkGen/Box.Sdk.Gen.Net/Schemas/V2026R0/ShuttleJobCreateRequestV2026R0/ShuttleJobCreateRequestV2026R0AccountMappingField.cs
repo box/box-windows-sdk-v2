@@ -7,7 +7,7 @@ using Box.Sdk.Gen.Schemas;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleJobCreateRequestV2026R0AccountMappingField : ISerializable {
         /// <summary>
-        /// Whether account mapping is enabled for the shuttle job. Defaults to
+        /// Whether account mapping is enabled for the Shuttle job. Defaults to
         /// `false` when `account_mapping` is omitted on create.
         /// </summary>
         [JsonPropertyName("is_enabled")]

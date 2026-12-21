@@ -32,7 +32,10 @@ namespace Box.Sdk.Gen.Schemas {
         public AiExtractStructuredAgent AiAgent { get; set; }
 
         /// <summary>
-        /// A flag to indicate whether confidence scores for every extracted field should be returned. Estimates the likelihood that an extracted metadata field value is accurate and correct. Displays a numerical and categorical confidence score to help users and automated systems quickly determine extraction reliability.
+        /// A flag to indicate whether confidence scores for every extracted
+        /// field should be returned. Estimates the likelihood that an extracted metadata field value is accurate and correct. Displays a numerical and categorical confidence score to help users and automated systems quickly determine extraction reliability.
+        /// 
+        /// Confidence scores are supported only for Gemini models. If you use `ai_agent` to override the model, choose a Gemini model to receive confidence scores.
         /// </summary>
         [JsonPropertyName("include_confidence_score")]
         public bool? IncludeConfidenceScore { get; set; }

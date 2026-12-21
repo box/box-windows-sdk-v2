@@ -6,7 +6,7 @@ using System.Collections.Generic;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttleSystemV2026R0 : ISerializable {
         /// <summary>
-        /// The unique identifier for the shuttle system.
+        /// The unique identifier for the Shuttle system.
         /// </summary>
         [JsonPropertyName("id")]
         public string Id { get; }
@@ -19,7 +19,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttleSystemV2026R0TypeField> Type { get; }
 
         /// <summary>
-        /// The display name of the shuttle system.
+        /// The display name of the Shuttle system.
         /// </summary>
         [JsonPropertyName("name")]
         public string Name { get; }
@@ -40,7 +40,7 @@ namespace Box.Sdk.Gen.Schemas {
         public string? Label { get; init; }
 
         /// <summary>
-        /// The current connection state of the shuttle system.
+        /// The current connection state of the Shuttle system.
         /// </summary>
         [JsonPropertyName("state")]
         [JsonConverter(typeof(StringEnumConverter<ShuttleSystemV2026R0StateField>))]
