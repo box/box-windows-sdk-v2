@@ -7,7 +7,7 @@ using Box.Sdk.Gen.Schemas;
 namespace Box.Sdk.Gen.Schemas {
     public class ShuttlePathMappingV2026R0 : ISerializable {
         /// <summary>
-        /// The unique identifier for the shuttle path mapping.
+        /// The unique identifier for the Shuttle path mapping.
         /// </summary>
         [JsonPropertyName("id")]
         public string Id { get; }
@@ -20,7 +20,7 @@ namespace Box.Sdk.Gen.Schemas {
         public StringEnum<ShuttlePathMappingV2026R0TypeField> Type { get; }
 
         /// <summary>
-        /// The unique identifier of the shuttle job this mapping belongs to.
+        /// The unique identifier of the Shuttle job this mapping belongs to.
         /// </summary>
         [JsonPropertyName("job_id")]
         public string JobId { get; }
